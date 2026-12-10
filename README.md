@@ -16,7 +16,8 @@ assets/js/main.js        figure prev/next, lightbox, optional GIF-on-hover
 assets/img/pubs/         figure images (WebP, max 1600 px wide)
 assets/img/portrait-2026.jpg portrait (4:5 crop, 960 px wide)
 assets/img/favicon.svg
-assets/pdf/CV_MinKukKim.pdf
+assets/pdf/CV_MinKukKim.pdf  current CV (the CV link on the page points here)
+assets/pdf/archive/       older CVs kept for reference, not linked from the page
 ```
 
 ## Everyday edits
@@ -29,6 +30,8 @@ assets/pdf/CV_MinKukKim.pdf
   author markers go right after the name (`Seong Tae Kim*`, `Suyong Yun†`), legend text is `pub_legend` in `profile.yml`.
 - "Now" line: `now:` in `_data/profile.yml`. Set it to `""` to hide it.
 - Accent color: `--accent` in `assets/css/main.css`.
+- New CV: move the current `assets/pdf/CV_MinKukKim.pdf` into `assets/pdf/archive/` with a date in its name,
+  then save the new one under the same name so the link keeps working.
 
 ## Figures
 
