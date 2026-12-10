@@ -32,7 +32,7 @@ links:
 scholar: https://scholar.google.com/citations?user=omTinbUAAAAJ
 
 # Legend for the author markers used in publications.yml. HTML allowed. Empty to hide.
-pub_legend: "<sup>*</sup> Corresponding author &nbsp;&middot;&nbsp; <sup>†</sup> Equal contribution"
+pub_legend: "<sup>*</sup> Equal contribution &nbsp;&middot;&nbsp; <sup>†</sup> Corresponding author"
 
 # Paragraphs. HTML allowed.
 bio:

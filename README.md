@@ -27,7 +27,7 @@ assets/pdf/archive/       older CVs kept for reference, not linked from the page
   The first figure is the teaser; visitors flip through the rest with the arrows and click to enlarge.
   Leave a link `url: ""` to show it as "(soon)".
   `blurb` is the one-line description under the title (wrap the hook in `<em>`);
-  author markers go right after the name (`Seong Tae Kim*`, `Suyong Yun†`), legend text is `pub_legend` in `profile.yml`.
+  author markers go right after the name (`Suyong Yun*` for equal contribution, `Seong Tae Kim†` for corresponding), legend text is `pub_legend` in `profile.yml`.
 - "Now" line: `now:` in `_data/profile.yml`. Set it to `""` to hide it.
 - Accent color: `--accent` in `assets/css/main.css`.
 - New CV: move the current `assets/pdf/CV_MinKukKim.pdf` into `assets/pdf/archive/` with a date in its name,
