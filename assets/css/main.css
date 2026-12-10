@@ -145,6 +145,24 @@ main { padding-top: 64px; padding-bottom: 64px; }
 }
 .news .date { color: var(--mute); font-variant-numeric: tabular-nums; }
 
+/* ---- service ---- */
+.service li {
+  display: grid;
+  grid-template-columns: 172px minmax(0, 1fr);
+  column-gap: 24px;
+  font-size: 16px;
+  line-height: 1.55;
+  padding: 4px 0;
+}
+#service { margin-top: 112px; padding-top: 34px; border-top-color: var(--line, #d9d4ca); }
+.service .role-s { color: var(--mute); }
+.service li > span:last-child { color: var(--ink-2); }
+@media (max-width: 720px) {
+  .service li { grid-template-columns: minmax(0, 1fr); row-gap: 0; padding: 6px 0; }
+  .service .role-s { font-size: 14px; }
+  #service { margin-top: 76px; padding-top: 26px; }
+}
+
 /* ---- publications ---- */
 .sec-pubs { display: block; }
 .sec-head {

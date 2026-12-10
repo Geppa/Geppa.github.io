@@ -1,0 +1,5 @@
+# Newest first within each line.
+- role: Conference reviewer
+  venues: NeurIPS 2026, ECCV 2026, AAAI 2025
+- role: Journal reviewer
+  venues: IEEE TPAMI

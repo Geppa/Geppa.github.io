@@ -56,6 +56,13 @@ tab: bio
   </section>
 
 
+  <section class="sec rise d4" id="service">
+    <h2 class="label">Service</h2>
+    <ul class="service">
+      {% for sv in site.data.service %}<li><span class="role-s">{{ sv.role }}</span><span>{{ sv.venues }}</span></li>{% endfor %}
+    </ul>
+  </section>
+
   <a class="next-card rise d4" href="{{ site.baseurl }}/projects/">
     <span class="next-text">
       <span class="next-label">Next</span>
