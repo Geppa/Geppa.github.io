@@ -154,13 +154,13 @@ main { padding-top: 64px; padding-bottom: 64px; }
   line-height: 1.55;
   padding: 4px 0;
 }
-#service { margin-top: 112px; padding-top: 34px; border-top-color: var(--line, #d9d4ca); }
+#service { padding-top: 50px; padding-bottom: 40px; }
 .service .role-s { color: var(--mute); }
 .service li > span:last-child { color: var(--ink-2); }
 @media (max-width: 720px) {
   .service li { grid-template-columns: minmax(0, 1fr); row-gap: 0; padding: 6px 0; }
   .service .role-s { font-size: 14px; }
-  #service { margin-top: 76px; padding-top: 26px; }
+  #service { padding-top: 36px; padding-bottom: 28px; }
 }
 
 /* ---- publications ---- */
